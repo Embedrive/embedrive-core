@@ -2,8 +2,8 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
+    <PackageId>Embedrive.Core</PackageId>
+    <Description>A simple, extensible .NET library for managing files and folders, starting with local disk storage.</Description>
   </PropertyGroup>
 
 </Project>
