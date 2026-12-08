@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Embedrive.Core/Embedrive.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Embedrive.Core.Tests/Embedrive.Core.Tests.csproj" />
+  </Folder>
+</Solution>
