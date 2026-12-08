@@ -1,0 +1,27 @@
+<Project>
+
+  <!-- Language and compiler settings shared by every project in the repository. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <!-- Package metadata shared by every packable project. -->
+  <PropertyGroup>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Authors>Embedrive contributors</Authors>
+    <Company>Embedrive</Company>
+    <Product>Embedrive</Product>
+    <Copyright>Copyright (c) 2026 Embedrive</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/Embedrive/embedrive-core</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Embedrive/embedrive-core</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>embedrive;file-manager;file-storage;storage;files;folders</PackageTags>
+  </PropertyGroup>
+
+</Project>
