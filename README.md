@@ -1,5 +1,7 @@
 # Embedrive Core
 
+[![CI](https://github.com/Embedrive/embedrive-core/actions/workflows/ci.yml/badge.svg)](https://github.com/Embedrive/embedrive-core/actions/workflows/ci.yml)
+
 **A simple, extensible .NET library for managing files and folders, starting with local disk storage.**
 
 > ⚠️ **Status: early development.** The API below is the planned design and may change before `v0.1.0`.
